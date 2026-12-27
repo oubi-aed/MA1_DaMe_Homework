@@ -1,0 +1,26 @@
+part_name,length_mm,weight_g
+M3 screw,6.0,0.5
+M4 screw,10.0,1.2
+M5 screw,16.0,2.5
+M4 nut,3.2,0.8
+M6 nut,5.0,2.4
+M6 washer,1.6,0.9
+Spring pin,12.0,1.5
+Hex bolt M8,40.0,22.0
+Hex bolt M10,60.0,45.0
+Dowel pin,30.0,18.0
+Threaded rod 50,50.0,28.0
+Set screw M8,25.0,12.0
+Eye bolt,55.0,48.0
+L-bracket,100.0,160.0
+Mounting plate,150.0,280.0
+Gusset,120.0,190.0
+Hinge,110.0,210.0
+Clamp block,130.0,240.0
+Flange,140.0,300.0
+Drive shaft,300.0,850.0
+Linear rail,400.0,1200.0
+Guide rod,350.0,700.0
+Lead screw,320.0,900.0
+Axle,280.0,650.0
+Rack bar,380.0,1100.0
