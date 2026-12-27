@@ -1,0 +1,20 @@
+[project]
+name = "ma1-dame-homework"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "oubi-aed", email = "alexander.oberhoer23@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "umap-learn>=0.6.0",
+]
+
+[project.scripts]
+ma1-dame-homework = "ma1_dame_homework:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
